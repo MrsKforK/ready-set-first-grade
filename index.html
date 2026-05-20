@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ready, Set, First Grade!</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#5B2A86">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-en="Skip to main content" data-es="Saltar al contenido principal">Skip to main content</a>
+
+  <header class="hero">
+    <div class="sunburst" aria-hidden="true"></div>
+    <div class="hero-content">
+      <div class="top-row">
+        <p class="eyebrow">Mrs. Karrie’s Class</p>
+        <button id="languageToggle" class="language-toggle" aria-label="Change language">Español</button>
+      </div>
+      <h1 data-en="Ready, Set, First Grade!" data-es="¡Listos para primer grado!">Ready, Set, First Grade!</h1>
+      <p class="subtitle" data-en="A low-stress summer guide for rising first graders." data-es="Una guía de verano con menos estrés para estudiantes que van a primer grado.">A low-stress summer guide for rising first graders.</p>
+      <p class="tagline" data-en="For the parent you want to be… and the parent you realistically have to be sometimes." data-es="Para la familia que quieres ser… y la familia que a veces, de manera realista, tienes que ser.">For the parent you want to be… and the parent you realistically have to be sometimes.</p>
+      <div class="hero-actions">
+        <a href="#quickstart" class="primary-btn" data-en="Start Here" data-es="Empieza aquí">Start Here</a>
+        <a href="#links" class="secondary-btn" data-en="Open Links" data-es="Abrir enlaces">Open Links</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="jump-panel" aria-label="Quick start navigation">
+    <div class="jump-shell">
+      <div class="jump-header">
+        <span class="jump-kicker" data-en="Start here" data-es="Empieza aquí">Start here</span>
+        <h2 data-en="What kind of help do you need today?" data-es="¿Qué tipo de ayuda necesitas hoy?">What kind of help do you need today?</h2>
+        <p data-en="Tap one card. No scrolling hunt. No guilt. Just the quickest path to something useful." data-es="Toca una tarjeta. Sin buscar por toda la página. Sin culpa. Solo el camino más rápido hacia algo útil.">Tap one card. No scrolling hunt. No guilt. Just the quickest path to something useful.</p>
+      </div>
+      <div class="jump-grid">
+        <button type="button" id="jumpWeekly" class="jump-card purple" data-target="#weekly3" aria-label="Jump to weekly planner">
+          <span class="jump-icon" aria-hidden="true">✨</span>
+          <span class="jump-copy">
+            <strong data-en="Plan my week" data-es="Planear mi semana">Plan my week</strong>
+            <small data-en="Pick 3 doable activities" data-es="Elige 3 actividades posibles">Pick 3 doable activities</small>
+          </span>
+        </button>
+        <button type="button" id="jumpIdea" class="jump-card orange" data-target="#easyIdea" aria-label="Jump to random easy idea and generate an idea">
+          <span class="jump-icon" aria-hidden="true">🎲</span>
+          <span class="jump-copy">
+            <strong data-en="Give me an easy idea" data-es="Dame una idea fácil">Give me an easy idea</strong>
+            <small data-en="Low-prep learning right now" data-es="Aprendizaje fácil ahora">Low-prep learning right now</small>
+          </span>
+        </button>
+        <a href="#watch" class="jump-card green">
+          <span class="jump-icon" aria-hidden="true">▶</span>
+          <span class="jump-copy">
+            <strong data-en="Use screen time well" data-es="Usar pantallas bien">Use screen time well</strong>
+            <small data-en="Videos, chants, movement" data-es="Videos, cantos, movimiento">Videos, chants, movement</small>
+          </span>
+        </a>
+        <a href="#travel" class="jump-card purple">
+          <span class="jump-icon" aria-hidden="true">🚗</span>
+          <span class="jump-copy">
+            <strong data-en="Road trip help" data-es="Ayuda para viajes">Road trip help</strong>
+            <small data-en="Learning ideas on the go" data-es="Aprendizaje en camino">Learning ideas on the go</small>
+          </span>
+        </a>
+        <a href="#louisville" class="jump-card orange">
+          <span class="jump-icon" aria-hidden="true">📚</span>
+          <span class="jump-copy">
+            <strong data-en="Find free local fun" data-es="Encontrar diversión gratis">Find free local fun</strong>
+            <small data-en="Library + Cultural Pass" data-es="Biblioteca + Cultural Pass">Library + Cultural Pass</small>
+          </span>
+        </a>
+        <a href="#bingo" class="jump-card green">
+          <span class="jump-icon" aria-hidden="true">☑</span>
+          <span class="jump-copy">
+            <strong data-en="Open the bingo board" data-es="Abrir el bingo">Open the bingo board</strong>
+            <small data-en="Track summer learning" data-es="Marcar aprendizaje de verano">Track summer learning</small>
+          </span>
+        </a>
+      </div>
+      <a href="#links" class="jump-link-strip">
+        <span aria-hidden="true">🔗</span>
+        <strong data-en="Need a link fast?" data-es="¿Necesitas un enlace rápido?">Need a link fast?</strong>
+        <small data-en="Open the full resource directory" data-es="Abrir todos los enlaces de recursos">Open the full resource directory</small>
+      </a>
+    </div>
+  </section>
+
+  <nav class="quick-nav" aria-label="Sticky app shortcuts">
+    <a href="#quickstart" class="nav-purple" data-en="Plan" data-es="Plan">Plan</a>
+    <a href="#watch" class="nav-orange" data-en="Watch" data-es="Ver">Watch</a>
+    <a href="#listen" class="nav-green" data-en="Listen" data-es="Escuchar">Listen</a>
+    <a href="#travel" class="nav-orange" data-en="Travel" data-es="Viajes">Travel</a>
+    <a href="#behavior" class="nav-green" data-en="Feelings" data-es="Emociones">Feelings</a>
+    <a href="#louisville" class="nav-purple" data-en="Free Fun" data-es="Gratis">Free Fun</a>
+    <a href="#bingo" class="nav-orange" data-en="Bingo" data-es="Bingo">Bingo</a>
+    <a href="#checklist" class="nav-green" data-en="Checklist" data-es="Lista">Checklist</a>
+    <a href="#links" class="nav-purple" data-en="Links" data-es="Enlaces">Links</a>
+  </nav>
+
+  <main id="main">
+    <section id="quickstart" class="card quickstart">
+      <div class="section-label" data-en="Quick Start" data-es="Inicio rápido">Quick Start</div>
+      <h2 data-en="Pick 3 this week, not 30 a day." data-es="Elige 3 esta semana, no 30 al día.">Pick 3 this week, not 30 a day.</h2>
+      <div class="quick-grid">
+        <div><strong data-en="1. Read or listen" data-es="1. Leer o escuchar">1. Read or listen</strong><span data-en="Book, podcast, library story, or audiobook." data-es="Libro, pódcast, cuento de la biblioteca o audiolibro.">Book, podcast, library story, or audiobook.</span></div>
+        <div><strong data-en="2. Move or go outside" data-es="2. Moverse o salir">2. Move or go outside</strong><span data-en="Park, chalk, water play, walk, or Danny Go!" data-es="Parque, tiza, agua, paseo o Danny Go!">Park, chalk, water play, walk, or Danny Go!</span></div>
+        <div><strong data-en="3. Count, write, or build" data-es="3. Contar, escribir o construir">3. Count, write, or build</strong><span data-en="Snacks, blocks, journal, cooking, or shapes." data-es="Meriendas, bloques, diario, cocina o figuras.">Snacks, blocks, journal, cooking, or shapes.</span></div>
+      </div>
+    
+</section>
+
+    <section class="card notice-card">
+      <div class="section-label" data-en="Family Tech Reminder" data-es="Recordatorio de tecnología">Family Tech Reminder</div>
+      <h2 data-en="Responsible use matters." data-es="El uso responsable importa.">Responsible use matters.</h2>
+      <ul class="pretty-list">
+        <li data-en="Please monitor children closely when using YouTube, websites, apps, or any linked resource." data-es="Supervise de cerca a los niños cuando usen YouTube, sitios web, apps o cualquier recurso enlazado.">Please monitor children closely when using YouTube, websites, apps, or any linked resource.</li>
+        <li data-en="Use screen time as a tool: short, purposeful, and balanced with play, rest, reading, and outdoor time." data-es="Use el tiempo de pantalla como una herramienta: corto, con propósito y balanceado con juego, descanso, lectura y tiempo afuera.">Use screen time as a tool: short, purposeful, and balanced with play, rest, reading, and outdoor time.</li>
+        <li data-en="Preview videos and links before your child uses them. Ads, recommendations, and platform content can change." data-es="Revise videos y enlaces antes de que su hijo/a los use. Los anuncios, recomendaciones y contenido de las plataformas pueden cambiar.">Preview videos and links before your child uses them. Ads, recommendations, and platform content can change.</li>
+        <li data-en="If something does not feel right for your family, skip it. There are plenty of no-screen options here too." data-es="Si algo no se siente adecuado para su familia, omítalo. También hay muchas opciones sin pantalla aquí.">If something does not feel right for your family, skip it. There are plenty of no-screen options here too.</li>
+      </ul>
+    </section>
+
+    <section class="card notice-card ai-card">
+      <div class="section-label" data-en="About This Guide" data-es="Sobre esta guía">About This Guide</div>
+      <h2 data-en="Made with care — and AI assistance." data-es="Hecha con cuidado — y con ayuda de IA.">Made with care — and AI assistance.</h2>
+      <p data-en="This site was created by Mrs. Karrie with the assistance of AI tools. Families should still preview, monitor, and verify resources before using them with children." data-es="Este sitio fue creado por Mrs. Karrie con la ayuda de herramientas de IA. Las familias deben revisar, supervisar y verificar los recursos antes de usarlos con niños.">This site was created by Mrs. Karrie with the assistance of AI tools. Families should still preview, monitor, and verify resources before using them with children.</p>
+      <p data-en="Links and apps can change over time, so adult judgment wins every time." data-es="Los enlaces y las apps pueden cambiar con el tiempo, así que el criterio de un adulto siempre gana.">Links and apps can change over time, so adult judgment wins every time.</p>
+    </section>
+
+    <section class="card install-card">
+      <div class="section-label" data-en="Save It" data-es="Guárdalo">Save It</div>
+      <h2 data-en="Save this guide to your home screen." data-es="Guarda esta guía en la pantalla principal.">Save this guide to your home screen.</h2>
+      <div class="resource-grid">
+        <div class="mini-card">
+          <h3 data-en="iPhone/iPad" data-es="iPhone/iPad">iPhone/iPad</h3>
+          <ol>
+            <li data-en="Open this guide in Safari." data-es="Abre esta guía en Safari.">Open this guide in Safari.</li>
+            <li data-en="Tap the Share button." data-es="Toca el botón de compartir.">Tap the Share button.</li>
+            <li data-en="Choose “Add to Home Screen.”" data-es="Elige “Agregar a pantalla de inicio”.">Choose “Add to Home Screen.”</li>
+          </ol>
+        </div>
+        <div class="mini-card">
+          <h3 data-en="Android/Chrome" data-es="Android/Chrome">Android/Chrome</h3>
+          <ol>
+            <li data-en="Open this guide in Chrome." data-es="Abre esta guía en Chrome.">Open this guide in Chrome.</li>
+            <li data-en="Tap the three-dot menu." data-es="Toca el menú de tres puntos.">Tap the three-dot menu.</li>
+            <li data-en="Choose “Add to Home screen” or “Install app.”" data-es="Elige “Agregar a pantalla principal” o “Instalar app”.">Choose “Add to Home screen” or “Install app.”</li>
+          </ol>
+        </div>
+      </div>
+      <p class="parent-hack"><strong data-en="Why?" data-es="¿Por qué?">Why?</strong> <span data-en="It keeps the bingo board, checklist, and resource links easy to find all summer." data-es="Mantiene el bingo, la lista de preparación y los enlaces fáciles de encontrar durante todo el verano.">It keeps the bingo board, checklist, and resource links easy to find all summer.</span></p>
+    </section>
+
+
+    <section id="weekly3" class="card weekly-card">
+      <div class="section-label" data-en="This Week" data-es="Esta semana">This Week</div>
+      <h2 data-en="Choose your 3 for the week." data-es="Elige tus 3 para la semana.">Choose your 3 for the week.</h2>
+      <p data-en="Pick one from each group. That is enough. Really." data-es="Elige una de cada grupo. Eso es suficiente. De verdad.">Pick one from each group. That is enough. Really.</p>
+      <div class="weekly-grid">
+        <div class="weekly-column">
+          <h3 data-en="Read or Listen" data-es="Leer o escuchar">Read or Listen</h3>
+          <label><input type="radio" name="weekly-read" value="Read a book"><span data-en="Read a book together" data-es="Leer un libro juntos">Read a book together</span></label>
+          <label><input type="radio" name="weekly-read" value="Listen to a podcast"><span data-en="Listen to a kid podcast" data-es="Escuchar un pódcast infantil">Listen to a kid podcast</span></label>
+          <label><input type="radio" name="weekly-read" value="Visit the library"><span data-en="Visit the library" data-es="Visitar la biblioteca">Visit the library</span></label>
+          <label><input type="radio" name="weekly-read" value="Practice phonics chant"><span data-en="Practice a phonics chant" data-es="Practicar un canto de fonética">Practice a phonics chant</span></label>
+        </div>
+        <div class="weekly-column">
+          <h3 data-en="Move or Play" data-es="Moverse o jugar">Move or Play</h3>
+          <label><input type="radio" name="weekly-move" value="Play outside 20 minutes"><span data-en="Play outside for 20 minutes" data-es="Jugar afuera 20 minutos">Play outside for 20 minutes</span></label>
+          <label><input type="radio" name="weekly-move" value="Do Danny Go"><span data-en="Do a Danny Go movement video" data-es="Hacer un video de movimiento de Danny Go">Do a Danny Go movement video</span></label>
+          <label><input type="radio" name="weekly-move" value="Park playdate"><span data-en="Plan a park playdate" data-es="Planear juego en el parque">Plan a park playdate</span></label>
+          <label><input type="radio" name="weekly-move" value="Obstacle course"><span data-en="Build an obstacle course" data-es="Construir una pista de obstáculos">Build an obstacle course</span></label>
+        </div>
+        <div class="weekly-column">
+          <h3 data-en="Count, Write, or Build" data-es="Contar, escribir o construir">Count, Write, or Build</h3>
+          <label><input type="radio" name="weekly-build" value="Write a sentence"><span data-en="Write or draw one sentence" data-es="Escribir o dibujar una oración">Write or draw one sentence</span></label>
+          <label><input type="radio" name="weekly-build" value="Count snacks"><span data-en="Count snacks or toys" data-es="Contar meriendas o juguetes">Count snacks or toys</span></label>
+          <label><input type="radio" name="weekly-build" value="Cook and measure"><span data-en="Help cook and measure" data-es="Ayudar a cocinar y medir">Help cook and measure</span></label>
+          <label><input type="radio" name="weekly-build" value="Build with blocks"><span data-en="Build with blocks or LEGOs" data-es="Construir con bloques o LEGOs">Build with blocks or LEGOs</span></label>
+        </div>
+      </div>
+      <div class="weekly-actions">
+        <button id="clearWeekly" class="small-btn ghost" data-en="Clear choices" data-es="Borrar opciones">Clear choices</button>
+        <p id="weeklySummary" class="progress-text"></p>
+      </div>
+    </section>
+
+    <section id="easyIdea" class="card idea-card">
+      <div class="section-label" data-en="Quick Help" data-es="Ayuda rápida">Quick Help</div>
+      <h2 data-en="Need an easy idea right now?" data-es="¿Necesitas una idea fácil ahora?">Need an easy idea right now?</h2>
+      <p data-en="Tap the button for a low-prep idea that sneaks in learning." data-es="Toca el botón para una idea fácil que incluye aprendizaje sin complicarse.">Tap the button for a low-prep idea that sneaks in learning.</p>
+      <button id="randomIdeaBtn" class="big-action" data-en="Give me an easy idea" data-es="Dame una idea fácil">Give me an easy idea</button>
+      <div id="randomIdeaBox" class="idea-output" data-en="Your idea will appear here." data-es="Tu idea aparecerá aquí.">Your idea will appear here.</div>
+    </section>
+
+    <section id="permission" class="card permission">
+      <h2 data-en="Your Summer Permission Slip" data-es="Tu permiso para el verano">Your Summer Permission Slip</h2>
+      <p data-en="This summer, you officially have permission to keep learning simple." data-es="Este verano, tienes permiso oficial para mantener el aprendizaje sencillo.">This summer, you officially have permission to keep learning simple.</p>
+      <div class="permission-grid">
+        <span data-en="Educational shows count." data-es="Los programas educativos cuentan.">Educational shows count.</span>
+        <span data-en="Podcasts in the car count." data-es="Los pódcasts en el carro cuentan.">Podcasts in the car count.</span>
+        <span data-en="Library visits count." data-es="Las visitas a la biblioteca cuentan.">Library visits count.</span>
+        <span data-en="Cooking together counts." data-es="Cocinar juntos cuenta.">Cooking together counts.</span>
+        <span data-en="Sidewalk chalk counts." data-es="La tiza en la acera cuenta.">Sidewalk chalk counts.</span>
+        <span data-en="Grocery store math counts." data-es="Las matemáticas en la tienda cuentan.">Grocery store math counts.</span>
+        <span data-en="Park playdates count." data-es="Jugar en el parque con amigos cuenta.">Park playdates count.</span>
+        <span data-en="Rest counts." data-es="El descanso cuenta.">Rest counts.</span>
+        <span data-en="Boredom counts too." data-es="Aburrirse también cuenta.">Boredom counts too.</span>
+      </div>
+      <blockquote data-en="You do not need a Pinterest-perfect summer. You need a doable one." data-es="No necesitas un verano perfecto de Pinterest. Necesitas uno posible.">You do not need a Pinterest-perfect summer. You need a doable one.</blockquote>
+    </section>
+
+    <section class="stats-row" aria-label="Helpful numbers">
+      <div class="stat"><strong>15–20</strong><span data-en="minutes a few times a week helps keep skills fresh" data-es="minutos algunas veces por semana ayudan a mantener las habilidades">minutes a few times a week helps keep skills fresh</span></div>
+      <div class="stat"><strong>3</strong><span data-en="activities a week is a great start" data-es="actividades por semana es un buen comienzo">activities a week is a great start</span></div>
+      <div class="stat"><strong>✓</strong><span data-en="play, rest, and boredom count too" data-es="jugar, descansar y aburrirse también cuenta">play, rest, and boredom count too</span></div>
+    </section>
+
+    <section id="watch" class="card">
+      <div class="section-label" data-en="Screen Time That Helps" data-es="Pantallas que ayudan">Screen Time That Helps</div>
+      <h2 data-en="Watch + Learn" data-es="Ver y aprender">Watch + Learn</h2>
+      <p class="section-note" data-en="Use it like a tool, not a guilt trip." data-es="Úsalo como una herramienta, no como una razón para sentir culpa.">Use it like a tool, not a guilt trip.</p>
+      
+<div class="resource-grid">
+  <div class="mini-card">
+    <h3 data-en="Read + Phonics" data-es="Lectura y fonética">Read + Phonics</h3>
+    <ul class="linked-list">
+      <li><a href="https://www.youtube.com/@officialalphablocks" target="_blank" rel="noopener">Alphablocks</a><span data-en="letter sounds, blending, early reading" data-es="sonidos de letras, combinación de sonidos, lectura inicial">letter sounds, blending, early reading</span></li>
+      <li><a href="https://www.youtube.com/@JackHartmann" target="_blank" rel="noopener">Jack Hartmann</a><span data-en="phonics, sight words, counting, movement" data-es="fonética, palabras frecuentes, conteo, movimiento">phonics, sight words, counting, movement</span></li>
+      <li><a href="https://www.youtube.com/results?search_query=Mr+B+children%27s+educational+songs" target="_blank" rel="noopener">Mr. B</a><span data-en="educational songs and movement practice" data-es="canciones educativas y práctica con movimiento">educational songs and movement practice</span></li>
+      <li><a href="https://www.youtube.com/results?search_query=phonics+dance+video" target="_blank" rel="noopener">Phonics Dance video</a><span data-en="chants and motions" data-es="cantos y movimientos">chants and motions</span></li>
+      <li><a href="https://www.youtube.com/results?search_query=hunks+and+chunks+dance+video" target="_blank" rel="noopener">Hunks and Chunks Dance video</a><span data-en="chunks, vowel teams, digraphs" data-es="combinaciones, equipos vocálicos, dígrafos">chunks, vowel teams, digraphs</span></li>
+    </ul>
+  </div>
+  <div class="mini-card">
+    <h3 data-en="Count" data-es="Contar">Count</h3>
+    <ul class="linked-list">
+      <li><a href="https://www.youtube.com/@officialnumberblocks" target="_blank" rel="noopener">Numberblocks</a><span data-en="counting, number sense, adding, subtracting" data-es="conteo, sentido numérico, suma, resta">counting, number sense, adding, subtracting</span></li>
+    </ul>
+  </div>
+  <div class="mini-card">
+    <h3 data-en="Move" data-es="Moverse">Move</h3>
+    <ul class="linked-list">
+      <li><a href="https://www.youtube.com/@DannyGo" target="_blank" rel="noopener">Danny Go!</a><span data-en="movement, listening, brain breaks, learning games" data-es="movimiento, escucha, descansos activos, juegos de aprendizaje">movement, listening, brain breaks, learning games</span></li>
+      <li><a href="https://www.youtube.com/@GraciesCorner" target="_blank" rel="noopener">Gracie’s Corner</a><span data-en="letters, numbers, routines, social skills, music" data-es="letras, números, rutinas, habilidades sociales, música">letters, numbers, routines, social skills, music</span></li>
+    </ul>
+  </div>
+  <div class="mini-card">
+    <h3 data-en="Explore" data-es="Explorar">Explore</h3>
+    <ul class="linked-list">
+      <li><a href="https://www.youtube.com/@Octonauts" target="_blank" rel="noopener">Octonauts</a><span data-en="ocean animals, habitats, science vocabulary" data-es="animales del océano, hábitats, vocabulario científico">ocean animals, habitats, science vocabulary</span></li>
+      <li><a href="https://pbskids.org/wildkratts/" target="_blank" rel="noopener">Wild Kratts</a><span data-en="animals, ecosystems, creature facts" data-es="animales, ecosistemas, datos sobre criaturas">animals, ecosystems, creature facts</span></li>
+    </ul>
+  </div>
+</div>
+
+      <p class="small-note" data-en="Many are available on YouTube, PBS Kids, Netflix, or streaming depending on account and location." data-es="Muchos están disponibles en YouTube, PBS Kids, Netflix o streaming, según la cuenta y ubicación.">Many are available on YouTube, PBS Kids, Netflix, or streaming depending on account and location.</p>
+    </section>
+
+    <section id="listen" class="card">
+      <div class="section-label" data-en="Screen-Free" data-es="Sin pantallas">Screen-Free</div>
+      <h2 data-en="Listen Without Screens" data-es="Escuchar sin pantallas">Listen Without Screens</h2>
+      <p data-en="Free kid-friendly podcasts are great for car rides, coloring, building, rest time, or background noise." data-es="Los pódcasts gratuitos para niños son ideales para viajes en carro, colorear, construir, descansar o escuchar de fondo.">Free kid-friendly podcasts are great for car rides, coloring, building, rest time, or background noise.</p>
+      
+<div class="three-list">
+  <div><h3 data-en="Stories + Imagination" data-es="Cuentos e imaginación">Stories + Imagination</h3>
+    <ul class="linked-list compact">
+      <li><a href="https://www.storiespodcast.com/" target="_blank" rel="noopener">Stories Podcast</a></li>
+      <li><a href="https://www.wbur.org/podcasts/circleround" target="_blank" rel="noopener">Circle Round</a></li>
+      <li><a href="https://www.littlestoriestinypeople.com/" target="_blank" rel="noopener">Little Stories for Tiny People</a></li>
+    </ul></div>
+  <div><h3 data-en="Science + Curiosity" data-es="Ciencia y curiosidad">Science + Curiosity</h3>
+    <ul class="linked-list compact">
+      <li><a href="https://tinkercast.com/shows/wow-in-the-world/" target="_blank" rel="noopener">Wow in the World</a></li>
+      <li><a href="https://www.brainson.org/" target="_blank" rel="noopener">Brains On!</a></li>
+      <li><a href="https://www.vermontpublic.org/podcast/but-why-a-podcast-for-curious-kids" target="_blank" rel="noopener">But Why</a></li>
+    </ul></div>
+  <div><h3 data-en="Calm + Mindfulness" data-es="Calma y atención plena">Calm + Mindfulness</h3>
+    <ul class="linked-list compact">
+      <li><a href="https://www.chaneltsang.com/podcast" target="_blank" rel="noopener">Peace Out</a></li>
+      <li><a href="https://www.goodnightworldpodcast.com/" target="_blank" rel="noopener">Goodnight World</a></li>
+    </ul></div>
+</div>
+
+      <p class="parent-hack"><strong data-en="Parent hack:" data-es="Truco para familias:">Parent hack:</strong> <span data-en="Pair a podcast with coloring, LEGO, play dough, or a snack and call it quiet learning time." data-es="Combina un pódcast con colorear, LEGO, plastilina o una merienda y llámalo aprendizaje tranquilo.">Pair a podcast with coloring, LEGO, play dough, or a snack and call it quiet learning time.</span></p>
+    </section>
+
+
+    <section id="travel" class="card travel-card">
+      <div class="section-label" data-en="On the Go" data-es="En camino">On the Go</div>
+      <h2 data-en="Road Trips + Travel Learning" data-es="Aprendizaje en viajes">Road Trips + Travel Learning</h2>
+      <p data-en="Use car rides, errands, flights, hotel stays, and waiting time for quick learning without extra supplies." data-es="Usa viajes en carro, mandados, vuelos, hoteles y tiempos de espera para aprender sin materiales extra.">Use car rides, errands, flights, hotel stays, and waiting time for quick learning without extra supplies.</p>
+      <div class="resource-grid">
+        <div class="mini-card">
+          <h3 data-en="Reading on the Road" data-es="Lectura en camino">Reading on the Road</h3>
+          <ul class="pretty-list">
+            <li data-en="Find letters on signs." data-es="Buscar letras en letreros.">Find letters on signs.</li>
+            <li data-en="Read store names, menus, maps, and labels." data-es="Leer nombres de tiendas, menús, mapas y etiquetas.">Read store names, menus, maps, and labels.</li>
+            <li data-en="Play “I spy something that starts with…”" data-es="Jugar “Veo algo que empieza con…”">Play “I spy something that starts with…”</li>
+            <li data-en="Listen for rhyming words in songs." data-es="Escuchar palabras que riman en canciones.">Listen for rhyming words in songs.</li>
+          </ul>
+        </div>
+        <div class="mini-card">
+          <h3 data-en="Math on the Move" data-es="Matemáticas en movimiento">Math on the Move</h3>
+          <ul class="pretty-list">
+            <li data-en="Count cars, trucks, exits, snacks, or steps." data-es="Contar carros, camiones, salidas, meriendas o pasos.">Count cars, trucks, exits, snacks, or steps.</li>
+            <li data-en="Compare more/less: Which line has more people?" data-es="Comparar más/menos: ¿Qué fila tiene más personas?">Compare more/less: Which line has more people?</li>
+            <li data-en="Look for shapes in buildings and signs." data-es="Buscar figuras en edificios y letreros.">Look for shapes in buildings and signs.</li>
+            <li data-en="Use snacks for quick addition/subtraction stories." data-es="Usar meriendas para cuentos rápidos de suma/resta.">Use snacks for quick addition/subtraction stories.</li>
+          </ul>
+        </div>
+        <div class="mini-card">
+          <h3 data-en="Talk + Storytelling" data-es="Hablar y contar cuentos">Talk + Storytelling</h3>
+          <ul class="pretty-list">
+            <li data-en="Tell a story about where you are going." data-es="Contar un cuento sobre a dónde van.">Tell a story about where you are going.</li>
+            <li data-en="Ask: What do you notice? What do you wonder?" data-es="Preguntar: ¿Qué notas? ¿Qué te preguntas?">Ask: What do you notice? What do you wonder?</li>
+            <li data-en="Make predictions: What will we see next?" data-es="Hacer predicciones: ¿Qué veremos después?">Make predictions: What will we see next?</li>
+            <li data-en="Practice kindness words with servers, clerks, and family." data-es="Practicar palabras amables con empleados, familiares y otras personas.">Practice kindness words with servers, clerks, and family.</li>
+          </ul>
+        </div>
+        <div class="mini-card">
+          <h3 data-en="Travel Sanity Savers" data-es="Ideas para sobrevivir el viaje">Travel Sanity Savers</h3>
+          <ul class="pretty-list">
+            <li data-en="Download podcasts before leaving." data-es="Descargar pódcasts antes de salir.">Download podcasts before leaving.</li>
+            <li data-en="Pack crayons, a notebook, stickers, and one small toy." data-es="Empacar crayones, un cuaderno, calcomanías y un juguete pequeño.">Pack crayons, a notebook, stickers, and one small toy.</li>
+            <li data-en="Use movement breaks: 10 jumps, 10 toe touches, 10 big breaths." data-es="Usar descansos de movimiento: 10 saltos, tocar los pies 10 veces, 10 respiraciones grandes.">Use movement breaks: 10 jumps, 10 toe touches, 10 big breaths.</li>
+            <li data-en="Let boredom do a little work too." data-es="Dejar que el aburrimiento también haga un poco de trabajo.">Let boredom do a little work too.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="louisville" class="card split-card">
+      <div>
+        <div class="section-label" data-en="Free Local Fun" data-es="Diversión local gratis">Free Local Fun</div>
+        <h2 data-en="Free Louisville Summer Fun" data-es="Diversión de verano gratis en Louisville">Free Louisville Summer Fun</h2>
+        <h3>Louisville Free Public Library</h3>
+        <ul class="linked-list">
+          <li><a href="https://www.lfpl.org/summerreading" target="_blank" rel="noopener" data-en="Summer Reading Program" data-es="Programa de lectura de verano">Summer Reading Program</a><span data-en="read, log, earn prizes" data-es="leer, registrar, ganar premios">read, log, earn prizes</span></li>
+          <li><a href="https://lfpl.beanstack.com/reader365" target="_blank" rel="noopener">Beanstack</a><span data-en="log summer reading" data-es="registrar lectura de verano">log summer reading</span></li>
+          <li><a href="https://www.lfpl.org/events" target="_blank" rel="noopener" data-en="Library events" data-es="Eventos de la biblioteca">Library events</a><span data-en="story times and free activities" data-es="cuentacuentos y actividades gratuitas">story times and free activities</span></li>
+          <li><span data-en="Books, audiobooks, learning activities, and air conditioning" data-es="Libros, audiolibros, actividades de aprendizaje y aire acondicionado">Books, audiobooks, learning activities, and air conditioning</span></li>
+        </ul>
+        <h3>Louisville Cultural Pass</h3>
+        <ul class="linked-list">
+          <li><a href="https://louisvilleky.gov/government/arts-culture/cultural-pass" target="_blank" rel="noopener">Louisville Cultural Pass</a><span data-en="free arts and culture access for ages 0–21" data-es="acceso gratuito a arte y cultura para edades 0–21">free arts and culture access for ages 0–21</span></li>
+          <li><a href="https://culturalpass.app/" target="_blank" rel="noopener">Cultural Pass App</a><span data-en="digital pass" data-es="pase digital">digital pass</span></li>
+          <li><a href="https://fundforthearts.org/culturalpass/" target="_blank" rel="noopener">Fund for the Arts Cultural Pass</a><span data-en="program details" data-es="detalles del programa">program details</span></li>
+        </ul>
+      </div>
+      <div class="watercolor-panel">
+        <span data-en="FREE" data-es="GRATIS">FREE</span>
+        <strong data-en="Local Fun" data-es="Diversión local">Local Fun</strong>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-label" data-en="Tech Help" data-es="Ayuda tecnológica">Tech Help</div>
+      <h2 data-en="Free Apps + School Logins" data-es="Apps gratis y accesos escolares">Free Apps + School Logins</h2>
+      <div class="resource-grid">
+        <div class="mini-card">
+          <h3 data-en="School Apps" data-es="Apps de la escuela">School Apps</h3>
+          <ul class="linked-list">
+            <li><a href="https://clever.com/in/auth/login" target="_blank" rel="noopener">Clever</a><span data-en="school login hub" data-es="portal de acceso escolar">school login hub</span></li>
+            <li><a href="https://www.lexiacore5.com/" target="_blank" rel="noopener">Lexia Core5</a><span data-en="reading practice" data-es="práctica de lectura">reading practice</span></li>
+            <li><a href="https://login.imaginelearning.com/" target="_blank" rel="noopener">Imagine Learning</a><span data-en="school practice app" data-es="app escolar de práctica">school practice app</span></li>
+          </ul>
+        </div>
+        <div class="mini-card">
+          <h3 data-en="Free Apps" data-es="Apps gratis">Free Apps</h3>
+          <ul class="linked-list">
+            <li><a href="https://duoabc.com/" target="_blank" rel="noopener">DuoABC</a><span data-en="early reading and phonics" data-es="lectura inicial y fonética">early reading and phonics</span></li>
+            <li><a href="https://www.duolingo.com/" target="_blank" rel="noopener">Duolingo</a><span data-en="language and music" data-es="idioma y música">language and music</span></li>
+            <li><a href="https://pbskids.org/games/" target="_blank" rel="noopener">PBS Kids Games</a><span data-en="educational games" data-es="juegos educativos">educational games</span></li>
+            <li><a href="https://www.khanacademy.org/kids" target="_blank" rel="noopener">Khan Academy Kids</a><span data-en="reading, math, creativity" data-es="lectura, matemáticas, creatividad">reading, math, creativity</span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="parent-hack"><strong data-en="No login? No problem." data-es="¿No funciona el acceso? No pasa nada.">No login? No problem.</strong> <span data-en="Use the free links, library resources, podcasts, and outdoor ideas instead." data-es="Usa los enlaces gratis, recursos de la biblioteca, pódcasts e ideas al aire libre.">Use the free links, library resources, podcasts, and outdoor ideas instead.</span></p>
+    </section>
+
+    <section class="card">
+      <div class="section-label" data-en="Social Skills" data-es="Habilidades sociales">Social Skills</div>
+      <h2 data-en="Play Counts Too" data-es="Jugar también cuenta">Play Counts Too</h2>
+      <p data-en="Kids also need practice with friendship, sharing, taking turns, solving problems, creativity, independence, and confidence." data-es="Los niños también necesitan practicar amistad, compartir, tomar turnos, resolver problemas, creatividad, independencia y confianza.">Kids also need practice with friendship, sharing, taking turns, solving problems, creativity, independence, and confidence.</p>
+      <ul class="pretty-list">
+        <li data-en="Set up simple park meet-ups with classmates or neighborhood friends." data-es="Organiza encuentros sencillos en el parque con compañeros o vecinos.">Set up simple park meet-ups with classmates or neighborhood friends.</li>
+        <li data-en="Try splash pads, playgrounds, picnic lunches, popsicle meetups, library playdates, or neighborhood walks." data-es="Prueba juegos de agua, parques, picnic, paletas, citas en la biblioteca o caminatas por el vecindario.">Try splash pads, playgrounds, picnic lunches, popsicle meetups, library playdates, or neighborhood walks.</li>
+      </ul>
+      <blockquote data-en="It does not need to be fancy. Kids playing together is learning." data-es="No tiene que ser elegante. Cuando los niños juegan juntos, están aprendiendo.">It does not need to be fancy. Kids playing together is learning.</blockquote>
+    </section>
+
+    <section id="behavior" class="card behavior-card">
+      <div class="section-label" data-en="Big Feelings" data-es="Emociones grandes">Big Feelings</div>
+      <h2 data-en="Social-Emotional Support for Families" data-es="Apoyo socioemocional para familias">Social-Emotional Support for Families</h2>
+      <p data-en="Summer is not just academics. Kids are also practicing flexibility, frustration tolerance, turn-taking, kindness, and calming down." data-es="El verano no es solo académico. Los niños también practican flexibilidad, tolerancia a la frustración, tomar turnos, amabilidad y calmarse.">Summer is not just academics. Kids are also practicing flexibility, frustration tolerance, turn-taking, kindness, and calming down.</p>
+      <div class="resource-grid">
+        <div class="mini-card">
+          <h3 data-en="Conscious Discipline" data-es="Conscious Discipline">Conscious Discipline</h3>
+          <ul class="linked-list">
+            <li><a href="https://consciousdiscipline.com/professional-development/free-for-all/" target="_blank" rel="noopener">Conscious Discipline Free Resources</a><span data-en="connection, routines, self-regulation, and family tools" data-es="conexión, rutinas, autorregulación y herramientas familiares">connection, routines, self-regulation, and family tools</span></li>
+          </ul>
+        </div>
+        <div class="mini-card">
+          <h3 data-en="PBIS Family Resources" data-es="Recursos PBIS para familias">PBIS Family Resources</h3>
+          <ul class="linked-list">
+            <li><a href="https://www.challengingbehavior.org/implementation/family-engagement/" target="_blank" rel="noopener">Family Engagement Resources</a><span data-en="supporting positive behavior at home and in the community" data-es="apoyo para comportamiento positivo en casa y en la comunidad">supporting positive behavior at home and in the community</span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="parent-hack"><strong data-en="Low-guilt reminder:" data-es="Recordatorio sin culpa:">Low-guilt reminder:</strong> <span data-en="Practicing calm-down strategies, repair, and kindness counts as school readiness too." data-es="Practicar estrategias para calmarse, reparar y ser amable también cuenta como preparación para la escuela.">Practicing calm-down strategies, repair, and kindness counts as school readiness too.</span></p>
+    </section>
+
+    <section class="card">
+      <div class="section-label" data-en="Outside" data-es="Afuera">Outside</div>
+      <h2 data-en="Outdoor Learning Challenges" data-es="Retos de aprendizaje al aire libre">Outdoor Learning Challenges</h2>
+      <ul class="challenge-list">
+        <li data-en="Nature scavenger hunt" data-es="Búsqueda de tesoros en la naturaleza">Nature scavenger hunt</li>
+        <li data-en="Sidewalk chalk spelling" data-es="Deletrear con tiza en la acera">Sidewalk chalk spelling</li>
+        <li data-en="Water balloon math" data-es="Matemáticas con globos de agua">Water balloon math</li>
+        <li data-en="Count bugs, flowers, rocks, or sticks" data-es="Contar insectos, flores, piedras o palitos">Count bugs, flowers, rocks, or sticks</li>
+        <li data-en="Shape hunt around the neighborhood" data-es="Buscar figuras en el vecindario">Shape hunt around the neighborhood</li>
+        <li data-en="Build an obstacle course" data-es="Construir una pista de obstáculos">Build an obstacle course</li>
+        <li data-en="Plant something and observe it" data-es="Plantar algo y observarlo">Plant something and observe it</li>
+        <li data-en="Cloud watching and storytelling" data-es="Mirar nubes y contar historias">Cloud watching and storytelling</li>
+        <li data-en="Bike or scooter safety practice" data-es="Practicar seguridad en bicicleta o scooter">Bike or scooter safety practice</li>
+        <li data-en="20 minutes outside challenge" data-es="Reto de 20 minutos afuera">20 minutes outside challenge</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <div class="section-label" data-en="Low Cost" data-es="Bajo costo">Low Cost</div>
+      <h2 data-en="Dollar Tree Wins" data-es="Dollar Tree ayuda">Dollar Tree Wins</h2>
+      <p data-en="You do not need expensive curriculum. Grab a few simple supplies and keep them easy to reach." data-es="No necesitas un currículo caro. Consigue algunos materiales sencillos y déjalos fáciles de alcanzar.">You do not need expensive curriculum. Grab a few simple supplies and keep them easy to reach.</p>
+      <ul class="pretty-list">
+        <li data-en="Kindergarten or 1st grade workbooks" data-es="Cuadernos de kindergarten o primer grado">Kindergarten or 1st grade workbooks</li>
+        <li data-en="Flashcards" data-es="Tarjetas de práctica">Flashcards</li>
+        <li data-en="Sidewalk chalk" data-es="Tiza para la acera">Sidewalk chalk</li>
+        <li data-en="Dry erase markers" data-es="Marcadores borrables">Dry erase markers</li>
+        <li data-en="Journals or notebooks" data-es="Diarios o cuadernos">Journals or notebooks</li>
+        <li data-en="Crayons, markers, stickers, and index cards" data-es="Crayones, marcadores, calcomanías y tarjetas">Crayons, markers, stickers, and index cards</li>
+      </ul>
+      <p class="parent-hack"><strong data-en="Parent hack:" data-es="Truco para familias:">Parent hack:</strong> <span data-en="Put everything in one small basket. If it is easy to grab, it is more likely to happen." data-es="Pon todo en una canasta pequeña. Si es fácil de agarrar, es más probable que se use.">Put everything in one small basket. If it is easy to grab, it is more likely to happen.</span></p>
+    </section>
+
+    <section id="bingo" class="card bingo-card">
+      <div class="section-top">
+        <div>
+          <div class="section-label" data-en="Interactive" data-es="Interactivo">Interactive</div>
+          <h2 data-en="Ready for 1st Grade Bingo" data-es="Bingo: listo/a para primer grado">Ready for 1st Grade Bingo</h2>
+          <p data-en="Pick a few each week. Five in a row is a win!" data-es="Elige algunos cada semana. ¡Cinco en línea es una victoria!">Pick a few each week. Five in a row is a win!</p>
+        </div>
+        <div class="button-pair">
+          <button id="printBingo" class="small-btn" data-en="Print Bingo" data-es="Imprimir Bingo">Print Bingo</button>
+          <button id="resetBingo" class="small-btn ghost" data-en="Reset" data-es="Reiniciar">Reset</button>
+        </div>
+      </div>
+      <div class="bingo-grid" aria-label="Ready for 1st Grade Bingo"><button class="bingo-cell" data-bingo="0" aria-pressed="false" data-en="Read a book" data-es="Leer un libro">Read a book</button><button class="bingo-cell" data-bingo="1" aria-pressed="false" data-en="Listen to a podcast" data-es="Escuchar un pódcast">Listen to a podcast</button><button class="bingo-cell" data-bingo="2" aria-pressed="false" data-en="Count to 100" data-es="Contar hasta 100">Count to 100</button><button class="bingo-cell" data-bingo="3" aria-pressed="false" data-en="Count by 10s" data-es="Contar de 10 en 10">Count by 10s</button><button class="bingo-cell" data-bingo="4" aria-pressed="false" data-en="Write your first and last name" data-es="Escribir nombre y apellido">Write your first and last name</button><button class="bingo-cell" data-bingo="5" aria-pressed="false" data-en="Draw and label a picture" data-es="Dibujar y rotular una imagen">Draw and label a picture</button><button class="bingo-cell" data-bingo="6" aria-pressed="false" data-en="Practice Lexia" data-es="Practicar Lexia">Practice Lexia</button><button class="bingo-cell" data-bingo="7" aria-pressed="false" data-en="Practice Imagine Learning" data-es="Practicar Imagine Learning">Practice Imagine Learning</button><button class="bingo-cell" data-bingo="8" aria-pressed="false" data-en="Visit the library" data-es="Visitar la biblioteca">Visit the library</button><button class="bingo-cell" data-bingo="9" aria-pressed="false" data-en="Try a new fruit or veggie" data-es="Probar una fruta o verdura nueva">Try a new fruit or veggie</button><button class="bingo-cell" data-bingo="10" aria-pressed="false" data-en="Write a sentence" data-es="Escribir una oración">Write a sentence</button><button class="bingo-cell" data-bingo="11" aria-pressed="false" data-en="Play outside for 20 minutes" data-es="Jugar afuera 20 minutos">Play outside for 20 minutes</button><button class="bingo-cell" data-bingo="12" aria-pressed="false" data-en="Shape hunt" data-es="Buscar figuras">Shape hunt</button><button class="bingo-cell" data-bingo="13" aria-pressed="false" data-en="Sidewalk chalk spelling" data-es="Deletrear con tiza">Sidewalk chalk spelling</button><button class="bingo-cell" data-bingo="14" aria-pressed="false" data-en="Count snacks" data-es="Contar meriendas">Count snacks</button><button class="bingo-cell" data-bingo="15" aria-pressed="false" data-en="Help cook or measure" data-es="Ayudar a cocinar o medir">Help cook or measure</button><button class="bingo-cell" data-bingo="16" aria-pressed="false" data-en="Build with blocks" data-es="Construir con bloques">Build with blocks</button><button class="bingo-cell" data-bingo="17" aria-pressed="false" data-en="Park playdate" data-es="Jugar en el parque con amigos">Park playdate</button><button class="bingo-cell" data-bingo="18" aria-pressed="false" data-en="Tell a story" data-es="Contar un cuento">Tell a story</button><button class="bingo-cell" data-bingo="19" aria-pressed="false" data-en="Practice adding within 10" data-es="Practicar sumar hasta 10">Practice adding within 10</button><button class="bingo-cell" data-bingo="20" aria-pressed="false" data-en="Practice subtracting within 10" data-es="Practicar restar hasta 10">Practice subtracting within 10</button><button class="bingo-cell" data-bingo="21" aria-pressed="false" data-en="Watch Numberblocks" data-es="Ver Numberblocks">Watch Numberblocks</button><button class="bingo-cell" data-bingo="22" aria-pressed="false" data-en="Watch Alphablocks" data-es="Ver Alphablocks">Watch Alphablocks</button><button class="bingo-cell" data-bingo="23" aria-pressed="false" data-en="Do a Danny Go movement video" data-es="Hacer un video de movimiento de Danny Go">Do a Danny Go movement video</button><button class="bingo-cell" data-bingo="24" aria-pressed="false" data-en="Rest or quiet time" data-es="Descansar o tener tiempo tranquilo">Rest or quiet time</button></div>
+      <p id="bingoMessage" class="bingo-message">Tap boxes as you complete them.</p>
+
+      <details class="mobile-activity-list" open>
+        <summary data-en="Mobile-friendly activity checklist" data-es="Lista de actividades para celular">Mobile-friendly activity checklist</summary>
+        <div class="activity-list">
+      <label class="activity-row">
+        <input type="checkbox" data-bingo-list="0">
+        <span data-en="Read a book" data-es="Leer un libro">Read a book</span>
+      </label>
+    
+      <label class="activity-row">
+        <input type="checkbox" data-bingo-list="1">
+        <span data-en="Listen to a podcast" data-es="Escuchar un pódcast">Listen to a podcast</span>
+      </label>
+    
+      <label class="activity-row">
+        <input type="checkbox" data-bingo-list="2">
+        <span data-en="Count to 100" data-es="Contar hasta 100">Count to 100</span>
+      </label>
+    
+      <label class="activity-row">
+        <input type="checkbox" data-bingo-list="3">
+        <span data-en="Count by 10s" data-es="Contar de 10 en 10">Count by 10s</span>
+      </label>
+    
+      <label class="activity-row">
+        <input type="checkbox" data-bingo-list="4">
+        <span data-en="Write your first and last name" data-es="Escribir nombre y apellido">Write your first and last name</span>
+      </label>
+    
+      <label class="activity-row">
+        <input type="checkbox" data-bingo-list="5">
+        <span data-en="Draw and label a picture" data-es="Dibujar y rotular una imagen">Draw and label a picture</span>
+      </label>
+    
+      <label class="activity-row">
+        <input type="checkbox" data-bingo-list="6">
+        <span data-en="Practice Lexia" data-es="Practicar Lexia">Practice Lexia</span>
+      </label>
+    
+      <label class="activity-row">
+        <input type="checkbox" data-bingo-list="7">
+        <span data-en="Practice Imagine Learning" data-es="Practicar Imagine Learning">Practice Imagine Learning</span>
+      </label>
+    
+      <label class="activity-row">
+        <input type="checkbox" data-bingo-list="8">
+        <span data-en="Visit the library" data-es="Visitar la biblioteca">Visit the library</span>
+      </label>
+    
+      <label class="activity-row">
+        <input type="checkbox" data-bingo-list="9">
+        <span data-en="Try a new fruit or veggie" data-es="Probar una fruta o verdura nueva">Try a new fruit or veggie</span>
+      </label>
+    
+      <label class="activity-row">
+        <input type="checkbox" data-bingo-list="10">
+        <span data-en="Write a sentence" data-es="Escribir una oración">Write a sentence</span>
+      </label>
+    
+      <label class="activity-row">
+        <input type="checkbox" data-bingo-list="11">
+        <span data-en="Play outside for 20 minutes" data-es="Jugar afuera 20 minutos">Play outside for 20 minutes</span>
+      </label>
+    
+      <label class="activity-row">
+        <input type="checkbox" data-bingo-list="12">
+        <span data-en="Shape hunt" data-es="Buscar figuras">Shape hunt</span>
+      </label>
+    
+      <label class="activity-row">
+        <input type="checkbox" data-bingo-list="13">
+        <span data-en="Sidewalk chalk spelling" data-es="Deletrear con tiza">Sidewalk chalk spelling</span>
+      </label>
+    
+      <label class="activity-row">
+        <input type="checkbox" data-bingo-list="14">
+        <span data-en="Count snacks" data-es="Contar meriendas">Count snacks</span>
+      </label>
+    
+      <label class="activity-row">
+        <input type="checkbox" data-bingo-list="15">
+        <span data-en="Help cook or measure" data-es="Ayudar a cocinar o medir">Help cook or measure</span>
+      </label>
+    
+      <label class="activity-row">
+        <input type="checkbox" data-bingo-list="16">
+        <span data-en="Build with blocks" data-es="Construir con bloques">Build with blocks</span>
+      </label>
+    
+      <label class="activity-row">
+        <input type="checkbox" data-bingo-list="17">
+        <span data-en="Park playdate" data-es="Jugar en el parque con amigos">Park playdate</span>
+      </label>
+    
+      <label class="activity-row">
+        <input type="checkbox" data-bingo-list="18">
+        <span data-en="Tell a story" data-es="Contar un cuento">Tell a story</span>
+      </label>
+    
+      <label class="activity-row">
+        <input type="checkbox" data-bingo-list="19">
+        <span data-en="Practice adding within 10" data-es="Practicar sumar hasta 10">Practice adding within 10</span>
+      </label>
+    
+      <label class="activity-row">
+        <input type="checkbox" data-bingo-list="20">
+        <span data-en="Practice subtracting within 10" data-es="Practicar restar hasta 10">Practice subtracting within 10</span>
+      </label>
+    
+      <label class="activity-row">
+        <input type="checkbox" data-bingo-list="21">
+        <span data-en="Watch Numberblocks" data-es="Ver Numberblocks">Watch Numberblocks</span>
+      </label>
+    
+      <label class="activity-row">
+        <input type="checkbox" data-bingo-list="22">
+        <span data-en="Watch Alphablocks" data-es="Ver Alphablocks">Watch Alphablocks</span>
+      </label>
+    
+      <label class="activity-row">
+        <input type="checkbox" data-bingo-list="23">
+        <span data-en="Do a Danny Go movement video" data-es="Hacer un video de movimiento de Danny Go">Do a Danny Go movement video</span>
+      </label>
+    
+      <label class="activity-row">
+        <input type="checkbox" data-bingo-list="24">
+        <span data-en="Rest or quiet time" data-es="Descansar o tener tiempo tranquilo">Rest or quiet time</span>
+      </label>
+    </div>
+      </details>
+    </section>
+
+    <section id="checklist" class="card">
+      <div class="section-top">
+        <div>
+          <div class="section-label" data-en="Readiness" data-es="Preparación">Readiness</div>
+          <h2 data-en="1st Grade Readiness Checklist" data-es="Lista de preparación para primer grado">1st Grade Readiness Checklist</h2>
+          <p data-en="Helpful goals, not a pressure list. Progress matters more than perfection." data-es="Metas útiles, no una lista de presión. El progreso importa más que la perfección.">Helpful goals, not a pressure list. Progress matters more than perfection.</p>
+          <p id="checklistProgress" class="progress-text"></p>
+        </div>
+        <div class="button-pair">
+          <button id="printChecklist" class="small-btn" data-en="Print Checklist" data-es="Imprimir lista">Print Checklist</button>
+          <button id="resetChecklist" class="small-btn ghost" data-en="Reset" data-es="Reiniciar">Reset</button>
+        </div>
+      </div>
+      <div class="checklist-grid"><div class="mini-card"><h3 data-en="Reading + Language" data-es="Lectura y lenguaje">Reading + Language</h3>
+          <label class="check-row">
+            <input type="checkbox" data-save="check-reading-language-i-can-listen-to-a-story-and-talk-about-it">
+            <span data-en="I can listen to a story and talk about it." data-es="Puedo escuchar un cuento y hablar sobre él.">I can listen to a story and talk about it.</span>
+          </label>
+        
+          <label class="check-row">
+            <input type="checkbox" data-save="check-reading-language-i-can-recognize-many-letters-and-sounds">
+            <span data-en="I can name uppercase and lowercase letters and many letter sounds." data-es="Puedo nombrar letras mayúsculas y minúsculas y muchos sonidos de letras.">I can name uppercase and lowercase letters and many letter sounds.</span>
+          </label>
+        
+          <label class="check-row">
+            <input type="checkbox" data-save="check-reading-language-i-can-blend-simple-sounds-with-support">
+            <span data-en="I can blend simple sounds with support." data-es="Puedo combinar sonidos sencillos con apoyo.">I can blend simple sounds with support.</span>
+          </label>
+        
+          <label class="check-row">
+            <input type="checkbox" data-save="check-reading-language-i-can-notice-rhyming-words">
+            <span data-en="I can notice rhyming words." data-es="Puedo notar palabras que riman.">I can notice rhyming words.</span>
+          </label>
+        
+          <label class="check-row">
+            <input type="checkbox" data-save="check-reading-language-i-can-try-to-read-simple-words">
+            <span data-en="I can try to read and write simple CVC words." data-es="Puedo intentar leer y escribir palabras CVC sencillas.">I can try to read and write simple CVC words.</span>
+          </label>
+        </div><div class="mini-card"><h3 data-en="Writing" data-es="Escritura">Writing</h3>
+          <label class="check-row">
+            <input type="checkbox" data-save="check-writing-i-can-write-my-first-and-last-name">
+            <span data-en="I can write my first and last name." data-es="Puedo escribir mi nombre y apellido.">I can write my first and last name.</span>
+          </label>
+        
+          <label class="check-row">
+            <input type="checkbox" data-save="check-writing-i-can-draw-and-write-to-tell-about-an-idea">
+            <span data-en="I can draw and write to tell about an idea." data-es="Puedo dibujar y escribir para contar una idea.">I can draw and write to tell about an idea.</span>
+          </label>
+        
+          <label class="check-row">
+            <input type="checkbox" data-save="check-writing-i-can-write-a-simple-sentence">
+            <span data-en="I can write a simple sentence." data-es="Puedo escribir una oración sencilla.">I can write a simple sentence.</span>
+          </label>
+        
+          <label class="check-row">
+            <input type="checkbox" data-save="check-writing-i-can-use-spaces-between-words">
+            <span data-en="I can use spaces between words." data-es="Puedo usar espacios entre palabras.">I can use spaces between words.</span>
+          </label>
+        
+          <label class="check-row">
+            <input type="checkbox" data-save="check-writing-i-can-try-capitals-and-periods">
+            <span data-en="I can try capitals and periods." data-es="Puedo intentar usar mayúsculas y puntos.">I can try capitals and periods.</span>
+          </label>
+        </div><div class="mini-card"><h3 data-en="Math" data-es="Matemáticas">Math</h3>
+          <label class="check-row">
+            <input type="checkbox" data-save="check-math-i-can-count-to-100">
+            <span data-en="I can count to 100." data-es="Puedo contar hasta 100.">I can count to 100.</span>
+          </label>
+        
+          <label class="check-row">
+            <input type="checkbox" data-save="check-math-i-can-count-by-10s">
+            <span data-en="I can count by 10s and count backward from 30." data-es="Puedo contar de 10 en 10 y contar hacia atrás desde 30.">I can count by 10s and count backward from 30.</span>
+          </label>
+        
+          <label class="check-row">
+            <input type="checkbox" data-save="check-math-i-can-recognize-numbers-to-20-or-higher">
+            <span data-en="I can recognize and write numbers 0–20." data-es="Puedo reconocer y escribir números 0–20.">I can recognize and write numbers 0–20.</span>
+          </label>
+        
+          <label class="check-row">
+            <input type="checkbox" data-save="check-math-i-can-add-within-10">
+            <span data-en="I can solve addition stories within 10 using objects or drawings." data-es="Puedo resolver cuentos de suma hasta 10 usando objetos o dibujos.">I can solve addition stories within 10 using objects or drawings.</span>
+          </label>
+        
+          <label class="check-row">
+            <input type="checkbox" data-save="check-math-i-can-subtract-within-10">
+            <span data-en="I can solve subtraction stories within 10 using objects or drawings." data-es="Puedo resolver cuentos de resta hasta 10 usando objetos o dibujos.">I can solve subtraction stories within 10 using objects or drawings.</span>
+          </label>
+        
+          <label class="check-row">
+            <input type="checkbox" data-save="check-math-i-can-compare-more-and-less">
+            <span data-en="I can compare more and less." data-es="Puedo comparar más y menos.">I can compare more and less.</span>
+          </label>
+        
+          <label class="check-row">
+            <input type="checkbox" data-save="check-math-i-can-name-basic-shapes">
+            <span data-en="I can name basic shapes." data-es="Puedo nombrar figuras básicas.">I can name basic shapes.</span>
+          </label>
+        </div><div class="mini-card"><h3 data-en="Independence + Social Skills" data-es="Independencia y habilidades sociales">Independence + Social Skills</h3>
+          <label class="check-row">
+            <input type="checkbox" data-save="check-independence-social-skills-i-can-take-turns">
+            <span data-en="I can take turns." data-es="Puedo tomar turnos.">I can take turns.</span>
+          </label>
+        
+          <label class="check-row">
+            <input type="checkbox" data-save="check-independence-social-skills-i-can-ask-for-help">
+            <span data-en="I can ask for help." data-es="Puedo pedir ayuda.">I can ask for help.</span>
+          </label>
+        
+          <label class="check-row">
+            <input type="checkbox" data-save="check-independence-social-skills-i-can-try-again-when-something-is-hard">
+            <span data-en="I can try again when something is hard." data-es="Puedo intentarlo otra vez cuando algo es difícil.">I can try again when something is hard.</span>
+          </label>
+        
+          <label class="check-row">
+            <input type="checkbox" data-save="check-independence-social-skills-i-can-follow-simple-directions">
+            <span data-en="I can follow simple directions." data-es="Puedo seguir instrucciones sencillas.">I can follow simple directions.</span>
+          </label>
+        
+          <label class="check-row">
+            <input type="checkbox" data-save="check-independence-social-skills-i-can-play-and-solve-problems-with-others">
+            <span data-en="I can play and solve problems with others." data-es="Puedo jugar y resolver problemas con otras personas.">I can play and solve problems with others.</span>
+          </label>
+        </div></div>
+    </section>
+
+    <section class="card">
+      <div class="section-label" data-en="Writing" data-es="Escritura">Writing</div>
+      <h2 data-en="Writing Practice" data-es="Práctica de escritura">Writing Practice</h2>
+      <ul class="pretty-list">
+        <li data-en="Write first and last name." data-es="Escribir nombre y apellido.">Write first and last name.</li>
+        <li data-en="Write or dictate simple sentences with spaces." data-es="Escribir o dictar oraciones sencillas con espacios.">Write or dictate simple sentences with spaces.</li>
+        <li data-en="Draw, tell, and write stories, opinions, or information." data-es="Dibujar, contar y escribir historias, opiniones o información.">Draw, tell, and write stories, opinions, or information.</li>
+        <li data-en="Try capital letters and periods." data-es="Intentar usar mayúsculas y puntos.">Try capital letters and periods.</li>
+        <li data-en="Stretch out sounds with inventive spelling." data-es="Estirar los sonidos con escritura inventada.">Stretch out sounds with inventive spelling.</li>
+      </ul>
+      <div class="prompt-box">
+        <h3 data-en="Journal Prompts" data-es="Ideas para escribir">Journal Prompts</h3>
+        <ul>
+          <li data-en="My favorite summer day" data-es="Mi día favorito del verano">My favorite summer day</li>
+          <li data-en="If I could invent anything..." data-es="Si pudiera inventar cualquier cosa...">If I could invent anything...</li>
+          <li data-en="What makes a good friend?" data-es="¿Qué hace a un buen amigo?">What makes a good friend?</li>
+          <li data-en="A creature I found outside" data-es="Una criatura que encontré afuera">A creature I found outside</li>
+          <li data-en="What I hope first grade is like" data-es="Cómo espero que sea primer grado">What I hope first grade is like</li>
+          <li data-en="If I had a pet dinosaur" data-es="Si tuviera un dinosaurio de mascota">If I had a pet dinosaur</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-label" data-en="Math" data-es="Matemáticas">Math</div>
+      <h2 data-en="Math Practice" data-es="Práctica de matemáticas">Math Practice</h2>
+      <ul class="pretty-list">
+        <li data-en="Count to 100 and by 10s." data-es="Contar hasta 100 y de 10 en 10.">Count to 100 and by 10s.</li>
+        <li data-en="Recognize numbers to 20+." data-es="Reconocer números hasta 20 o más.">Recognize numbers to 20+.</li>
+        <li data-en="Solve addition and subtraction stories within 10 using objects or drawings." data-es="Resolver cuentos de suma y resta hasta 10 usando objetos o dibujos.">Solve addition and subtraction stories within 10 using objects or drawings.</li>
+        <li data-en="Compare more and less." data-es="Comparar más y menos.">Compare more and less.</li>
+        <li data-en="Name basic shapes and solve simple story problems." data-es="Nombrar figuras básicas y resolver problemas sencillos.">Name basic shapes and solve simple story problems.</li>
+      </ul>
+      <div class="prompt-box">
+        <h3 data-en="Real-life math counts" data-es="Las matemáticas de la vida diaria cuentan">Real-life math counts</h3>
+        <ul>
+          <li data-en="Count snacks" data-es="Contar meriendas">Count snacks</li>
+          <li data-en="Sort laundry" data-es="Clasificar ropa">Sort laundry</li>
+          <li data-en="Measure ingredients" data-es="Medir ingredientes">Measure ingredients</li>
+          <li data-en="Read prices" data-es="Leer precios">Read prices</li>
+          <li data-en="Count coins" data-es="Contar monedas">Count coins</li>
+          <li data-en="Set the table" data-es="Poner la mesa">Set the table</li>
+          <li data-en="Build with blocks" data-es="Construir con bloques">Build with blocks</li>
+          <li data-en="Tell time during routines" data-es="Hablar de la hora durante las rutinas">Tell time during routines</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-label" data-en="Standards Connection" data-es="Conexión con habilidades">Standards Connection</div>
+      <h2 data-en="Kentucky Skills Connection" data-es="Conexión con habilidades de Kentucky">Kentucky Skills Connection</h2>
+      <p data-en="This guide lines up with big kindergarten-to-first-grade readiness skills from the Kentucky Academic Standards: listening and talking about books, phonological awareness, letter sounds, CVC words, drawing/writing to share ideas, counting to 100, writing numbers 0–20, comparing quantities, using objects or drawings for addition/subtraction stories within 10, fluency within 5, and naming basic shapes." data-es="Esta guía se conecta con habilidades importantes de preparación de kindergarten a primer grado de los Estándares Académicos de Kentucky: escuchar y hablar sobre libros, conciencia fonológica, sonidos de letras, palabras CVC, dibujar/escribir para compartir ideas, contar hasta 100, escribir números 0–20, comparar cantidades, usar objetos o dibujos para cuentos de suma/resta hasta 10, fluidez hasta 5 y nombrar figuras básicas.">This guide lines up with big kindergarten-to-first-grade readiness skills from the Kentucky Academic Standards: listening and talking about books, phonological awareness, letter sounds, CVC words, drawing/writing to share ideas, counting to 100, writing numbers 0–20, comparing quantities, using objects or drawings for addition/subtraction stories within 10, fluency within 5, and naming basic shapes.</p>
+      <blockquote data-en="Families do not need to teach the standards. The goal is to keep skills warm through reading, talking, playing, exploring, and practicing a little at a time." data-es="Las familias no necesitan enseñar los estándares. La meta es mantener las habilidades activas leyendo, hablando, jugando, explorando y practicando poco a poco.">Families do not need to teach the standards. The goal is to keep skills warm through reading, talking, playing, exploring, and practicing a little at a time.</blockquote>
+    </section>
+
+    <section id="links" class="links-section">
+      <div class="section-label" data-en="Tap + Go" data-es="Toca y abre">Tap + Go</div>
+      <h2 data-en="All Digital Links" data-es="Todos los enlaces digitales">All Digital Links</h2>
+      <p data-en="Backup directory: the most-used links are also included in the lists above." data-es="Directorio de respaldo: los enlaces más usados también están en las listas de arriba.">Backup directory: the most-used links are also included in the lists above.</p>
+      <section class="link-card"><h3 data-en="Louisville Summer Fun" data-es="Diversión de verano en Louisville">Louisville Summer Fun</h3><div class="button-grid"><a class="link-button" target="_blank" rel="noopener" href="https://www.lfpl.org/summerreading">LFPL Summer Reading</a><a class="link-button" target="_blank" rel="noopener" href="https://lfpl.beanstack.com/reader365">Log Reading: Beanstack</a><a class="link-button" target="_blank" rel="noopener" href="https://louisvilleky.gov/government/arts-culture/cultural-pass">Louisville Cultural Pass</a><a class="link-button" target="_blank" rel="noopener" href="https://culturalpass.app/">Cultural Pass App</a><a class="link-button" target="_blank" rel="noopener" href="https://fundforthearts.org/culturalpass/">Fund for the Arts Cultural Pass</a></div></section><section class="link-card"><h3 data-en="School + Learning Apps" data-es="Apps de la escuela y aprendizaje">School + Learning Apps</h3><div class="button-grid"><a class="link-button" target="_blank" rel="noopener" href="https://clever.com/in/auth/login">School Login: Clever</a><a class="link-button" target="_blank" rel="noopener" href="https://www.lexiacore5.com/">Reading Practice: Lexia Core5</a><a class="link-button" target="_blank" rel="noopener" href="https://login.imaginelearning.com/">Practice: Imagine Learning</a><a class="link-button" target="_blank" rel="noopener" href="https://duoabc.com/">Free Reading App: DuoABC</a><a class="link-button" target="_blank" rel="noopener" href="https://www.duolingo.com/">Language + Music: Duolingo</a><a class="link-button" target="_blank" rel="noopener" href="https://pbskids.org/games/">PBS Kids Games</a><a class="link-button" target="_blank" rel="noopener" href="https://www.khanacademy.org/kids">Khan Academy Kids</a></div></section><section class="link-card"><h3 data-en="Watch + Learn" data-es="Ver y aprender">Watch + Learn</h3><div class="button-grid"><a class="link-button" target="_blank" rel="noopener" href="https://www.youtube.com/@officialalphablocks">Alphablocks</a><a class="link-button" target="_blank" rel="noopener" href="https://www.youtube.com/@officialnumberblocks">Numberblocks</a><a class="link-button" target="_blank" rel="noopener" href="https://www.youtube.com/@DannyGo">Danny Go!</a><a class="link-button" target="_blank" rel="noopener" href="https://www.youtube.com/@JackHartmann">Jack Hartmann</a><a class="link-button" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=phonics+dance+video">Phonics Dance Video</a><a class="link-button" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=hunks+and+chunks+dance+video">Hunks and Chunks Dance Video</a><a class="link-button" target="_blank" rel="noopener" href="https://www.youtube.com/@GraciesCorner">Gracie’s Corner</a><a class="link-button" target="_blank" rel="noopener" href="https://www.youtube.com/@Octonauts">Octonauts</a><a class="link-button" target="_blank" rel="noopener" href="https://pbskids.org/wildkratts/">Wild Kratts</a></div></section><section class="link-card"><h3 data-en="Podcasts" data-es="Pódcasts">Podcasts</h3><div class="button-grid"><a class="link-button" target="_blank" rel="noopener" href="https://www.storiespodcast.com/">Stories Podcast</a><a class="link-button" target="_blank" rel="noopener" href="https://www.wbur.org/podcasts/circleround">Circle Round</a><a class="link-button" target="_blank" rel="noopener" href="https://www.littlestoriestinypeople.com/">Little Stories for Tiny People</a><a class="link-button" target="_blank" rel="noopener" href="https://tinkercast.com/shows/wow-in-the-world/">Wow in the World</a><a class="link-button" target="_blank" rel="noopener" href="https://www.brainson.org/">Brains On!</a><a class="link-button" target="_blank" rel="noopener" href="https://www.vermontpublic.org/podcast/but-why-a-podcast-for-curious-kids">But Why</a><a class="link-button" target="_blank" rel="noopener" href="https://www.chaneltsang.com/podcast">Peace Out</a><a class="link-button" target="_blank" rel="noopener" href="https://www.goodnightworldpodcast.com/">Goodnight World</a></div></section>
+      <section class="link-card"><h3 data-en="Family Behavior + SEL" data-es="Comportamiento familiar + SEL">Family Behavior + SEL</h3><div class="button-grid"><a class="link-button" target="_blank" rel="noopener" href="https://consciousdiscipline.com/professional-development/free-for-all/">Conscious Discipline Free Resources</a><a class="link-button" target="_blank" rel="noopener" href="https://www.challengingbehavior.org/implementation/family-engagement/">PBIS Family Engagement</a></div></section>
+    </section>
+
+    <footer>
+      <h2 data-en="You’ve got this." data-es="Tú puedes.">You’ve got this.</h2>
+      <p data-en="Small moments matter. Play counts. Rest counts. Love counts most." data-es="Los momentos pequeños importan. Jugar cuenta. Descansar cuenta. El amor cuenta más.">Small moments matter. Play counts. Rest counts. Love counts most.</p>
+      <p data-en="Have a safe, fun, and joy-filled summer!" data-es="¡Que tengan un verano seguro, divertido y lleno de alegría!">Have a safe, fun, and joy-filled summer!</p>
+      <strong>Love, Mrs. Karrie</strong>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

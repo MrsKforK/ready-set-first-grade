@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="110" fill="#5B2A86"/>
+<circle cx="370" cy="115" r="58" fill="#F58220"/>
+<path d="M82 346c78-85 162-87 250-17 39 31 70 34 98 13v82H82z" fill="#4CAF50"/>
+<path d="M123 223c41-35 83-39 126-9 38 26 76 29 116 7" fill="none" stroke="#FFE2C6" stroke-width="22" stroke-linecap="round"/>
+<text x="256" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="54" font-weight="800" fill="white">First</text>
+<text x="256" y="255" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" font-weight="800" fill="white">Grade</text>
+</svg>

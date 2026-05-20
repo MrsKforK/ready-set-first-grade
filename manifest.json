@@ -1,0 +1,15 @@
+{
+  "name": "Ready, Set, First Grade!",
+  "short_name": "First Grade",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fffaf5",
+  "theme_color": "#5B2A86",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
